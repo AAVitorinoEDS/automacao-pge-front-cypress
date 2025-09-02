@@ -1,0 +1,26 @@
+{
+  "name": "automation-beneficios-pge-front-cypress",
+  "version": "1.0.0",
+  "description": "![CI](https://github.com/wlsf82/cy-api-testing-errors/actions/workflows/ci.yml/badge.svg)",
+  "author": {
+    "name":   "André Alves Vitorino",
+    "email":  "andre.avitorino@extreme.digital"
+  },
+  "scripts": {
+    "clean": "rimraf cypress/reports cypress/cucumber-json cypress/screenshots",
+    "pretest": "npm run clean",
+    "test": "node run-tests.js",
+    "posttest": "node generate-report.js"
+  },  
+
+  "devDependencies": {
+    "cypress": "^14.5.2",
+    "@badeball/cypress-cucumber-preprocessor": "^22.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.4",
+    "cypress-dotenv": "^2.0.0",
+    "esbuild": "^0.25.1",
+    "mkdirp": "^3.0.1",
+    "multiple-cucumber-html-reporter": "^3.9.2",
+    "rimraf": "^6.0.1"
+  }
+}

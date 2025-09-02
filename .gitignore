@@ -1,0 +1,8 @@
+.env
+npm-debug.log
+node_modules
+cypress/reports/
+cypress/screenshots/
+cypress/videos/
+cypress/cucumber-json/
+Thumbs.db

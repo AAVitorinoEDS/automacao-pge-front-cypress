@@ -1,0 +1,13 @@
+{
+  "cucumberautocomplete.steps": [
+    "cypress/e2e/**/*.{js,ts}",
+    "cypress/support/step_definitions/**/*.{js,ts}"
+  ],
+  "cucumberautocomplete.strictGherkinCompletion": true,
+  "cucumberautocomplete.smartSnippets": true,
+  "cucumberautocomplete.skipDocStringsFormat": true,
+  "files.associations": {
+    "*.feature": "gherkin"
+  },
+  
+}

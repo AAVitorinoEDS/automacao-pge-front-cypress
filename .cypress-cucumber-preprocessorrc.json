@@ -1,0 +1,10 @@
+{
+  "messages": {
+    "enabled": true,
+    "output": "cypress/cucumber-json/cucumber-messages.ndjson"
+  },
+  "json": {
+    "enabled": true,
+    "output": "cypress/cucumber-json/cucumber-report.json"
+  }
+}
